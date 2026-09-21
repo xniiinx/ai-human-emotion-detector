@@ -44,5 +44,3 @@ To train your own emotion detection model, Refer to the notebook /facial_emotion
 #### Clone the repo:
 Run `pip install -r requirements.txt` <br/>
 ` python Emotion_Detection.py`
-
-
